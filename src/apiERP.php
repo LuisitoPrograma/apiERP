@@ -414,4 +414,9 @@ return ['success' => false, 'message' => 'No se pudo procesar la solicitud TTS.'
 public function uploadFilesToS3(array $data, string $masterAuthToken, bool $async = false): ?array {
 return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 28, $async, 90);
 }
+
+//FUNCTION - CREATE CARTESIA ACCESS TOKEN
+public function createCartesiaAccessToken(array $data, string $masterAuthToken): ?array {
+return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 29, false, 15);
+}
 }
