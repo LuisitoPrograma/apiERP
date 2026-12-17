@@ -419,4 +419,29 @@ return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 28, $as
 public function createCartesiaAccessToken(array $data, string $masterAuthToken): ?array {
 return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 29, false, 15);
 }
+
+//FUNCTION - PAYMENT GATEWAY POWERPAY
+public function paymentGatewayPowerPay(array $data, string $masterAuthToken): ?array {
+return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 30, false, 15);
+}
+
+//FUNCTION - PAYMENT GATEWAY IZIPAY
+public function paymentGatewayIzipay(array $data, string $masterAuthToken): ?array {
+return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 31, false, 15);
+}
+
+//FUNCTION - PAYMENT GATEWAY CULQI
+public function paymentGatewayCulqi(array $data, string $masterAuthToken): ?array {
+return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 32, false, 15);
+}
+
+//FUNCTION - PAYMENT GATEWAY OPENPAY
+public function paymentGatewayOpenPay(array $data, string $masterAuthToken): ?array {
+return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 33, false, 15);
+}
+
+//FUNCTION - PAYMENT GATEWAY MERCADO PAGO
+public function paymentGatewayMercadoPago(array $data, string $masterAuthToken): ?array {
+return $this->apierp_sendCompanyEndpointRequest($data, $masterAuthToken, 34, false, 15);
+}
 }
